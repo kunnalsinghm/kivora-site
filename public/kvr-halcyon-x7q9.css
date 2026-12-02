@@ -156,6 +156,6 @@ footer h4{font:500 14px var(--sans);color:#fff;margin-bottom:10px}footer .fg a{d
 .ok.err{background:#fff;color:#8A0F2B;padding:8px 12px;display:inline-block}
 
 /* Logo images (header and footer) */
-.logo img{display:block;height:50px;width:auto}
-footer .logo img{height:52px}
-@media(max-width:560px){.logo img{height:42px}}
+.logo img{display:block;height:40px;width:auto}
+footer .logo img{height:44px}
+@media(max-width:560px){.logo img{height:34px}}

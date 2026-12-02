@@ -133,26 +133,26 @@ All numbers in the charts, bars and demos are **illustrative** and labelled as s
 - **Fonts:** Instrument Serif for headlines and large numbers, Geist for everything else. Both load from Google Fonts, which is the only outside resource the site allows.
 - **Shape:** sharp corners (2px at most), thin rules, a numbered left margin on each section, no card grids and no decorative gradients.
 - **Colour meaning is consistent:** ink is normal, blue is cached, ochre is downgraded, ruby is a limit or a block. Keep it that way in any new chart.
-- **Logo:** see the next section. The logo's blue-to-violet gradient is the only blue and violet on the site; everything else uses the palette above.
+- **Logo:** see the next section. The logo pink (`#FC4975`) is a brighter sibling of the site's ruby (`--ruby`, `#C4143C`). Keep ruby for buttons and for any text that sits on a coloured fill: white text on the logo pink reaches only 3.3:1 contrast (small text needs 4.5:1), while white on ruby reaches 6.0:1.
 
 ### Logo
 
-The official logo is a blue-to-violet rounded square with a white K and arrow, next to a navy "Kivora" wordmark and a grey "by Zuvoxiae" line.
+The official logo is a geometric pink K (three angled pieces that read as a K and a forward arrow) next to the wordmark **KIVORA** in wide capital letters.
 
 | File | Use |
 | --- | --- |
-| `public/img/kivora-logo.png` | Full logo (transparent) for light backgrounds: site header and the legal pages |
-| `public/img/kivora-logo-light.png` | Full logo with a white wordmark for dark backgrounds: the footer |
-| `public/img/kivora-mark.svg` | The icon alone, as a sharp vector. Also used by `admin.html` |
-| `public/img/kivora-mark.png` | The icon alone, 512 px, transparent |
-| `public/favicon.svg` | Browser tab icon (same vector) |
-| `public/apple-touch-icon.png` | 180 px full-square icon for iOS home screens |
-| `public/og-image.png` | 1200 x 630 social-share image (logo on the page background) |
+| `public/img/kivora-logo.png` | Full logo, black wordmark, transparent: for light backgrounds (site header, legal pages) |
+| `public/img/kivora-logo-light.png` | Same artwork with a white wordmark: for dark backgrounds (footer) |
+| `public/img/kivora-mark.svg` | The pink K alone, as a sharp vector with clear space. Also used by `admin.html` |
+| `public/img/kivora-mark.png` | The pink K alone, 512 px, transparent |
+| `public/favicon.svg` | Browser tab icon (the same vector) |
+| `public/apple-touch-icon.png` | 180 px icon for iOS home screens: pink K on the dark site colour |
+| `public/og-image.png` | 1200 x 630 social-share image: white-wordmark logo on the dark site colour |
 
 Rules:
-- Use the light version on dark backgrounds and the normal one on light ones. Do not recolour, stretch, rotate or add effects.
-- Keep clear space around the logo at least equal to the height of the K.
-- The icon vector was rebuilt from the original artwork and checked against it pixel by pixel. The wordmark files are PNG, so keep them at their current size or smaller and let the browser scale down.
+- Use the white-wordmark file on dark backgrounds and the black-wordmark file on light ones. Do not recolour, stretch, rotate or add effects. The pink is `#FC4975`.
+- Keep clear space around the logo at least equal to the height of one of the K's pieces.
+- The K was traced to a vector from the original artwork and checked against it (about 98.6% overlap). Both lockup files were made from the same artwork, so the mark is identical in the header and the footer. The lockups are PNG: keep them at their current size or smaller and let the browser scale down.
 - `index.html` points `og:image` at `https://kivora-site-mu.vercel.app/og-image.png`. **Change that address when the site gets its final domain**, or sharing previews will break.
 
 ---
